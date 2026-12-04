@@ -907,5 +907,18 @@
       "en": "Staff Scientist, Boston Children's Hospital",
       "ar": "عالم متفرغ، مستشفى بوسطن للأطفال"
     }
+  },
+  {
+    "id": "rehearsal-person-c3",
+    "group": "student",
+    "cohort": 3,
+    "order": 0,
+    "published": true,
+    "name": "Rehearsal Person",
+    "image": "images/Female-icon.png",
+    "affiliation": {
+      "en": "Umm Al-Qura University",
+      "ar": "جامعة أم القرى"
+    }
   }
 ]
