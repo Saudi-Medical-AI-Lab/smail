@@ -1,5 +1,23 @@
 [
   {
+    "id": "test-draft-ignore",
+    "published": false,
+    "featured": false,
+    "order": -1,
+    "date": "2026-12",
+    "tag": "program",
+    "link": "news.html",
+    "external": false,
+    "title": {
+      "en": "TEST DRAFT (ignore)",
+      "ar": "مسودة تجريبية (تجاهل)"
+    },
+    "summary": {
+      "en": "Hidden test item, not visible",
+      "ar": "عنصر اختباري مخفي، غير مرئي"
+    }
+  },
+  {
     "id": "cohort3-closed",
     "published": true,
     "featured": true,
