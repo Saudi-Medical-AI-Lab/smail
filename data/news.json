@@ -1,5 +1,23 @@
 [
   {
+    "id": "smail-opens-cohort-3-applications",
+    "published": true,
+    "featured": false,
+    "order": -1,
+    "date": "2026-12",
+    "tag": "program",
+    "link": "https://smail.org.sa/program.html",
+    "external": false,
+    "title": {
+      "en": "SMAIL opens Cohort 3 applications",
+      "ar": "سمايل تفتح باب التقديم للدفعة الثالثة"
+    },
+    "summary": {
+      "en": "SMAIL has opened applications for Cohort 3.",
+      "ar": "فتحت سمايل باب التقديم للدفعة الثالثة."
+    }
+  },
+  {
     "id": "cohort3-closed",
     "published": true,
     "featured": true,
