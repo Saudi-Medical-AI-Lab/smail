@@ -68,7 +68,7 @@
     "group": "mentor",
     "cohort": 1,
     "order": 4,
-    "published": true,
+    "published": false,
     "name": "Othman Soufan",
     "image": "images/mentors/Othman_Soufan.png",
     "title": {
