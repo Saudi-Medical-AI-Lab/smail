@@ -1,8 +1,30 @@
 [
   {
-    "id": "cohort3-closed",
+    "id": "ai-medicine-workshop-riyadh",
     "published": true,
     "featured": true,
+    "order": -1,
+    "date": "2026-12",
+    "tag": "event",
+    "link": "news.html",
+    "external": false,
+    "title": {
+      "en": "AI in Medicine Workshop this Sunday in Riyadh",
+      "ar": "ورشة الذكاء الاصطناعي في الطب هذا الأحد في الرياض"
+    },
+    "summary": {
+      "en": "Join us this Sunday in Riyadh for the AI in Medicine workshop. Free to attend.",
+      "ar": "انضموا إلينا هذا الأحد في الرياض في ورشة الذكاء الاصطناعي في الطب. الحضور مجاني."
+    },
+    "body": {
+      "en": "The AI in Medicine workshop takes place this Sunday in Riyadh. Attendance is free. We look forward to seeing you there.",
+      "ar": "تُقام ورشة الذكاء الاصطناعي في الطب هذا الأحد في الرياض. الحضور مجاني. نتطلع إلى لقائكم."
+    }
+  },
+  {
+    "id": "cohort3-closed",
+    "published": true,
+    "featured": false,
     "order": 0,
     "date": "2026-09",
     "tag": "program",
