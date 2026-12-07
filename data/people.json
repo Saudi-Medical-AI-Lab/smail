@@ -319,6 +319,24 @@
     }
   },
   {
+    "id": "layla-hassan-c2",
+    "group": "mentor",
+    "cohort": 2,
+    "order": 20,
+    "published": true,
+    "name": "Dr. Layla Hassan",
+    "name_ar": "د. ليلى حسن",
+    "image": "images/Female-icon.png",
+    "title": {
+      "en": "Cardiologist",
+      "ar": "طبيبة قلب"
+    },
+    "affiliation": {
+      "en": "King Faisal Specialist Hospital",
+      "ar": "مستشفى الملك فيصل التخصصي"
+    }
+  },
+  {
     "id": "sulafah-khaled-noruldeen-c1",
     "group": "student",
     "cohort": 1,

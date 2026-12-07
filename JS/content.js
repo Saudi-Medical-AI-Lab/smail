@@ -40,7 +40,7 @@
   }
 
   function nameBlock(p, headingClass) {
-    const h5 = make('h5', headingClass || 'mt-3', p.name);
+    const h5 = make('h5', headingClass || 'mt-3', (lang() === 'ar' && p.name_ar) || p.name);
     if (!p.link) return h5;
     if (/linkedin\.com/i.test(p.link)) {
       h5.append(' ');
