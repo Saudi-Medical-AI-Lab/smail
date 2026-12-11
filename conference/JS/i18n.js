@@ -40,10 +40,10 @@ const translations = {
     lang_toggle_label: 'AR',
 
     // ── Home: Hero ──────────────────────────────────────────
-    hero_eyebrow: 'SMAIL First Conference, Proposed Feb 1–2, 2027',
+    hero_eyebrow: 'SMAIL First Conference, Proposed Sep 28, 2027, Riyadh',
     hero_title_pre: 'MEDICAL AI RESEARCH',
     hero_title_accent: 'IN SAUDI ARABIA',
-    hero_subtitle: 'A two-day, peer-reviewed medical AI research conference, under the supervision of SDAIA.',
+    hero_subtitle: 'A one-day, peer-reviewed medical AI research conference, under the supervision of SDAIA.',
     hero_chip_capacity: 'Up to 200 participants',
     hero_chip_sdaia: 'Under SDAIA supervision',
     hero_countdown_label: 'Countdown to the proposed opening',
@@ -55,7 +55,7 @@ const translations = {
     countdown_seconds: 'Sec',
 
     // ── Home: At a glance ────────────────────────────────────
-    glance_days_label: 'Conference days',
+    glance_days_label: 'Conference day',
     glance_tracks_label: 'Research tracks',
     glance_capacity_label: 'Target participants',
     glance_types_label: 'Paper formats',
@@ -80,11 +80,11 @@ const translations = {
     dates_m6_sub: 'Final materials prepared',
     dates_m7: 'Conference',
     dates_m7_sub: 'Proposed, pending final committee approval',
-    dates_window_3: 'Oct – Dec 2026',
+    dates_window_3: 'TBA',
     dates_window_4: 'TBA',
-    dates_window_5: 'Dec 2026 – Jan 2027',
-    dates_window_6: 'Dec 2026 – Jan 2027',
-    dates_window_7: 'Feb 1–2, 2027',
+    dates_window_5: 'TBA',
+    dates_window_6: 'TBA',
+    dates_window_7: 'Sep 28, 2027',
     dates_status_planned: 'Planned',
     dates_status_tba: 'TBA',
     dates_status_proposed: 'Proposed',
@@ -92,7 +92,7 @@ const translations = {
     // ── Home: Overview ───────────────────────────────────────
     about_eyebrow: 'About the Conference',
     about_heading: 'Medical AI research, given a rigorous stage',
-    about_p1: 'The conference invites research papers from students and researchers in medical AI, reviewed in multiple stages before the strongest work is presented over two days. It aims to become a leading Saudi venue for researchers from the Kingdom and the wider MENA region.',
+    about_p1: 'The conference invites research papers from students and researchers in medical AI, reviewed in multiple stages before the strongest work is presented over one day. It aims to become a leading Saudi venue for researchers from the Kingdom and the wider MENA region.',
     about_p2: "For the Kingdom, it's a chance to strengthen the medical-AI research ecosystem from the ground up.",
     sdaia_panel_caption: 'Under the supervision of the Saudi Data and AI Authority (SDAIA)',
 
@@ -130,13 +130,13 @@ const translations = {
     btn_view_cfp: 'View full Call for Papers',
 
     // ── Home: Program snapshot ───────────────────────────────
-    program_eyebrow: 'Two Days',
+    program_eyebrow: 'One Day',
     program_heading: 'How the program is shaped',
     program_description: 'A working structure, pending the venue and speakers. Full detail on the Program page.',
-    program_day1_label: 'Day 1',
+    program_day1_label: 'Morning',
     program_day1_theme: 'Methodologies & New Horizons',
     program_day1_desc: 'Opening, keynote, Track sessions 1–3, an invited clinical perspective, and a poster & demo session.',
-    program_day2_label: 'Day 2',
+    program_day2_label: 'Afternoon',
     program_day2_theme: 'Clinical Translation & Impact',
     program_day2_desc: 'Keynote, Track sessions 4–7, real-world deployment case studies, a governance & trust panel, and the closing awards.',
     btn_view_program: 'View the full program',
@@ -210,10 +210,10 @@ const translations = {
 
     // ── Program ────────────────────────────────────────────────
     program_h1: 'Program',
-    program_intro: 'A two-day structure the committee is finalizing around the confirmed venue and speakers.',
+    program_intro: 'A one-day structure the committee is finalizing around the confirmed venue and speakers.',
     program_schedule_tba: 'Exact session times will be set once the venue and speakers are confirmed. The running order below is fixed; the clock is not.',
-    prog_tab_day1: 'Day 1',
-    prog_tab_day2: 'Day 2',
+    prog_tab_day1: 'Morning',
+    prog_tab_day2: 'Afternoon',
     prog_s1_1: 'Opening & Welcome',
     prog_s1_2: 'Keynote',
     prog_s1_3: 'Track Sessions 1–3',
@@ -265,15 +265,15 @@ const translations = {
 
     // ── Venue & Travel ────────────────────────────────────────
     vt_h1: 'Venue & Travel',
-    vt_intro: 'The organizing committee has not finalized a venue or city yet.',
-    vt_main_tba: 'Venue and city: TBA.',
+    vt_intro: 'The conference is proposed to take place in Riyadh. The organizing committee has not finalized the venue yet.',
+    vt_main_tba: 'City: Riyadh (proposed). Venue: TBA.',
     vt_requirements_eyebrow: 'Requirements',
     vt_requirements_heading: 'What the committee is looking for',
     vt_req1: 'Capacity for up to 200 attendees',
     vt_req2: 'A dedicated poster and demo area',
     vt_req3: 'An on-site registration desk',
     vt_req4: 'Audio/visual systems for keynotes and panels',
-    vt_req5: 'Catering for two full conference days',
+    vt_req5: 'Catering for a full conference day',
     vt_travel_heading: 'Travel & hotel guidance',
     vt_travel_tba: 'Will be published once the venue and city are confirmed.',
 
@@ -360,7 +360,7 @@ const translations = {
     faqc_q5: "What's the review process?",
     faqc_a5: 'Submission via OpenReview, double-blind review, with at least three reviewers per full paper.',
     faqc_q6: 'Where and when is the conference?',
-    faqc_a6: 'Proposed for February 1–2, 2027, pending final committee approval. The venue and city have not been finalized yet; see the Venue & Travel page.',
+    faqc_a6: 'Proposed for September 28, 2027, in Riyadh, pending final committee approval. The venue has not been finalized yet; see the Venue & Travel page.',
     faqc_q7: 'How can my organization sponsor the conference?',
     faqc_a7: 'See the Sponsors page for the proposed tiers, or contact the organizing team directly by email.',
     faqc_q8: 'I have another question. Who do I contact?',
@@ -400,10 +400,10 @@ const translations = {
     lang_toggle_label: 'EN',
 
     // ── Home: Hero ──────────────────────────────────────────
-    hero_eyebrow: 'مؤتمر سمايل الأول، مقترح ١–٢ فبراير ٢٠٢٧',
+    hero_eyebrow: 'مؤتمر سمايل الأول، مقترح ٢٨ سبتمبر ٢٠٢٧، الرياض',
     hero_title_pre: 'أبحاث الذكاء الاصطناعي الطبي',
     hero_title_accent: 'في السعودية',
-    hero_subtitle: 'مؤتمر علمي مدته يومان لأبحاث الذكاء الاصطناعي الطبي، محكّم علميًا، وينعقد برعاية SDAIA.',
+    hero_subtitle: 'مؤتمر علمي مدته يوم واحد لأبحاث الذكاء الاصطناعي الطبي، محكّم علميًا، وينعقد برعاية SDAIA.',
     hero_chip_capacity: 'حتى ٢٠٠ مشارك',
     hero_chip_sdaia: 'برعاية هيئة SDAIA',
     hero_countdown_label: 'العد التنازلي للموعد المقترح',
@@ -415,7 +415,7 @@ const translations = {
     countdown_seconds: 'ثانية',
 
     // ── Home: At a glance ────────────────────────────────────
-    glance_days_label: 'أيام المؤتمر',
+    glance_days_label: 'يوم المؤتمر',
     glance_tracks_label: 'المحاور العلمية',
     glance_capacity_label: 'المشاركون المستهدفون',
     glance_types_label: 'أنواع الأوراق',
@@ -440,11 +440,11 @@ const translations = {
     dates_m6_sub: 'تجهيز المواد النهائية',
     dates_m7: 'انعقاد المؤتمر',
     dates_m7_sub: 'تاريخ مقترح، بانتظار الاعتماد النهائي من اللجنة',
-    dates_window_3: 'أكتوبر – ديسمبر ٢٠٢٦',
+    dates_window_3: 'لم يُحدد بعد',
     dates_window_4: 'لم يُحدد بعد',
-    dates_window_5: 'ديسمبر ٢٠٢٦ – يناير ٢٠٢٧',
-    dates_window_6: 'ديسمبر ٢٠٢٦ – يناير ٢٠٢٧',
-    dates_window_7: '١–٢ فبراير ٢٠٢٧',
+    dates_window_5: 'لم يُحدد بعد',
+    dates_window_6: 'لم يُحدد بعد',
+    dates_window_7: '٢٨ سبتمبر ٢٠٢٧',
     dates_status_planned: 'مخطط',
     dates_status_tba: 'لم يُحدد',
     dates_status_proposed: 'مقترح',
@@ -452,7 +452,7 @@ const translations = {
     // ── Home: Overview ───────────────────────────────────────
     about_eyebrow: 'عن المؤتمر',
     about_heading: 'أبحاث الذكاء الاصطناعي الطبي، على منصة علمية صارمة',
-    about_p1: 'يستقطب المؤتمر أوراقًا بحثية من الطلاب والباحثين في الذكاء الاصطناعي الطبي، تخضع لمراجعة علمية متعددة المراحل قبل عرض أفضلها على مدار يومين. يهدف إلى أن يكون محطة سعودية رائدة للباحثين من المملكة ومنطقة الشرق الأوسط وشمال أفريقيا.',
+    about_p1: 'يستقطب المؤتمر أوراقًا بحثية من الطلاب والباحثين في الذكاء الاصطناعي الطبي، تخضع لمراجعة علمية متعددة المراحل قبل عرض أفضلها خلال يوم واحد. يهدف إلى أن يكون محطة سعودية رائدة للباحثين من المملكة ومنطقة الشرق الأوسط وشمال أفريقيا.',
     about_p2: 'يمثّل المؤتمر بالنسبة للمملكة فرصة لتعزيز منظومة البحث العلمي في الذكاء الاصطناعي الطبي من الأساس.',
     sdaia_panel_caption: 'برعاية هيئة البيانات والذكاء الاصطناعي (SDAIA)',
 
@@ -490,13 +490,13 @@ const translations = {
     btn_view_cfp: 'عرض الدعوة الكاملة لتقديم الأبحاث',
 
     // ── Home: Program snapshot ───────────────────────────────
-    program_eyebrow: 'يومان',
+    program_eyebrow: 'يوم واحد',
     program_heading: 'كيف يُبنى البرنامج',
     program_description: 'هيكل عمل مبدئي، بانتظار تأكيد المكان والمتحدثين. التفاصيل في صفحة البرنامج.',
-    program_day1_label: 'اليوم الأول',
+    program_day1_label: 'الفترة الصباحية',
     program_day1_theme: 'المنهجيات والآفاق الجديدة',
     program_day1_desc: 'الافتتاح، كلمة رئيسية، جلسات المحاور ١–٣، منظور سريري مدعو، وجلسة ملصقات وعروض تطبيقية.',
-    program_day2_label: 'اليوم الثاني',
+    program_day2_label: 'الفترة المسائية',
     program_day2_theme: 'النقل السريري والأثر',
     program_day2_desc: 'كلمة رئيسية، جلسات المحاور ٤–٧، دراسات حالة للنشر الفعلي، حلقة نقاش حول الحوكمة والثقة، وحفل الختام والجوائز.',
     btn_view_program: 'عرض البرنامج الكامل',
@@ -570,10 +570,10 @@ const translations = {
 
     // ── Program ────────────────────────────────────────────────
     program_h1: 'البرنامج',
-    program_intro: 'هيكل عمل لمدة يومين تعمل اللجنة على تثبيته حول المكان والمتحدثين بعد تأكيدهما.',
+    program_intro: 'هيكل عمل ليوم واحد تعمل اللجنة على تثبيته حول المكان والمتحدثين بعد تأكيدهما.',
     program_schedule_tba: 'ستُحدَّد أوقات الجلسات الدقيقة فور تأكيد المكان والمتحدثين. ترتيب الجلسات أدناه ثابت، أما التوقيت فلم يُحدد بعد.',
-    prog_tab_day1: 'اليوم الأول',
-    prog_tab_day2: 'اليوم الثاني',
+    prog_tab_day1: 'الفترة الصباحية',
+    prog_tab_day2: 'الفترة المسائية',
     prog_s1_1: 'الافتتاح والترحيب',
     prog_s1_2: 'كلمة رئيسية',
     prog_s1_3: 'جلسات المحاور ١–٣',
@@ -625,15 +625,15 @@ const translations = {
 
     // ── Venue & Travel ────────────────────────────────────────
     vt_h1: 'المكان والسفر',
-    vt_intro: 'لم تُحدد اللجنة المنظمة بعد مكانًا أو مدينة للمؤتمر.',
-    vt_main_tba: 'المكان والمدينة: لم يُحددا بعد.',
+    vt_intro: 'يُقترح انعقاد المؤتمر في الرياض. لم تُحدد اللجنة المنظمة المكان بعد.',
+    vt_main_tba: 'المدينة: الرياض (مقترح). المكان: لم يُحدد بعد.',
     vt_requirements_eyebrow: 'المتطلبات',
     vt_requirements_heading: 'ما تبحث عنه اللجنة',
     vt_req1: 'سعة تصل إلى ٢٠٠ مشارك',
     vt_req2: 'منطقة مخصصة للملصقات والعروض التطبيقية',
     vt_req3: 'مكتب تسجيل في الموقع',
     vt_req4: 'أنظمة صوتية ومرئية للكلمات الرئيسية وحلقات النقاش',
-    vt_req5: 'تموين لمدة يومي المؤتمر الكاملين',
+    vt_req5: 'تموين ليوم المؤتمر كاملًا',
     vt_travel_heading: 'إرشادات السفر والفنادق',
     vt_travel_tba: 'ستُنشر فور تأكيد المكان والمدينة.',
 
@@ -720,7 +720,7 @@ const translations = {
     faqc_q5: 'ما هي عملية المراجعة؟',
     faqc_a5: 'التقديم عبر OpenReview، بتحكيم مزدوج التعمية، من ثلاثة محكّمين على الأقل لكل بحث كامل.',
     faqc_q6: 'أين ومتى يُعقد المؤتمر؟',
-    faqc_a6: 'مقترح ١–٢ فبراير ٢٠٢٧، بانتظار الاعتماد النهائي من اللجنة. لم يُحدد المكان والمدينة بعد؛ انظر صفحة المكان والسفر.',
+    faqc_a6: 'مقترح في ٢٨ سبتمبر ٢٠٢٧ في الرياض، بانتظار الاعتماد النهائي من اللجنة. لم يُحدد المكان بعد؛ انظر صفحة المكان والسفر.',
     faqc_q7: 'كيف يمكن لمؤسستنا رعاية المؤتمر؟',
     faqc_a7: 'طالع صفحة الرعاة للاطلاع على الفئات المقترحة، أو تواصل مباشرة مع فريق التنظيم عبر البريد الإلكتروني.',
     faqc_q8: 'لدي سؤال آخر، بمن أتواصل؟',
