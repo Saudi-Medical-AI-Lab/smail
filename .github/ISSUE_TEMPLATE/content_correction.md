@@ -8,4 +8,4 @@ labels: content
 
 **What should it say instead?**
 
-Please do not post private details here. For removal of personal information, email Saudimedicalailab@gmail.com.
+Please do not post private details here. For removal of personal information, email admin@smail.org.sa.

@@ -66,7 +66,7 @@ Everything on the `main` branch is published by GitHub Pages at smail.org.sa, us
 
 ## Contact
 
-- Email: Saudimedicalailab@gmail.com
+- Email: admin@smail.org.sa
 - LinkedIn: [Saudi Medical AI Lab](https://www.linkedin.com/company/saudi-medical-ai-lab)
 
 ## License
