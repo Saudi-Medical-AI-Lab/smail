@@ -730,12 +730,19 @@ html[dir="rtl"] .hero-overlay {
 
 
 /* Small institution logo on person cards */
+.person-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.6rem;
+}
+
 .person-logo {
   display: block;
   height: 34px;
   width: auto;
   max-width: 120px;
-  margin: 0.6rem auto 0;
   object-fit: contain;
 }
 

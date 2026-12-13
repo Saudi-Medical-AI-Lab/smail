@@ -954,9 +954,13 @@
       "ar": "عضو مجلس الإدارة"
     },
     "affiliation": {
-      "en": "Staff Scientist, Boston Children's Hospital",
-      "ar": "عالم متفرغ، مستشفى بوسطن للأطفال"
-    }
+      "en": "Staff Scientist, Boston Children's Hospital · King Saud University",
+      "ar": "عالم متفرغ، مستشفى بوسطن للأطفال · جامعة الملك سعود"
+    },
+    "logo": [
+      "images/uni logos/BCH.svg",
+      "images/uni logos/KSU.png"
+    ]
   },
   {
     "id": "mohammed-baharoon-c3",

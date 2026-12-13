@@ -73,13 +73,17 @@
       col.appendChild(make('p', 'text-muted mb-0', loc(p.title)));
       if (loc(p.affiliation)) col.appendChild(make('p', 'text-muted small mb-0', loc(p.affiliation)));
     }
-    if (p.logo) { // small institution logo under the card text
-      const logo = make('img', 'person-logo');
-      logo.src = p.logo;
-      logo.alt = '';
-      logo.loading = 'lazy';
-      logo.decoding = 'async';
-      col.appendChild(logo);
+    if (p.logo) { // small institution logo(s) under the card text
+      const wrap = make('div', 'person-logos');
+      [].concat(p.logo).forEach(src => {
+        const logo = make('img', 'person-logo');
+        logo.src = src;
+        logo.alt = '';
+        logo.loading = 'lazy';
+        logo.decoding = 'async';
+        wrap.appendChild(logo);
+      });
+      col.appendChild(wrap);
     }
     return col;
   }
