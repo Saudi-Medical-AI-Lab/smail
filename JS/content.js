@@ -243,7 +243,10 @@
     // Homepage counters follow the data (static text stays as the fallback). Shown as "N+".
     get('people').then(people => {
       document.querySelectorAll('[data-stat]').forEach(el => {
-        const n = people.filter(p => p.published !== false && p.group === el.getAttribute('data-stat')).length;
+        const group = el.getAttribute('data-stat');
+        // Count each person once, even if they mentored in several cohorts.
+        const n = new Set(people.filter(p => p.published !== false && p.group === group)
+          .map(p => p.name.replace(/^Dr\.?\s+/i, '').trim().toLowerCase())).size;
         if (n) el.textContent = n + '+';
       });
     }).catch(() => {});
