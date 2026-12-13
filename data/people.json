@@ -22,7 +22,7 @@
     "order": 1,
     "published": true,
     "name": "Yahya Bokhari",
-    "image": "images/mentors/Yahya_Bokhari.png",
+    "image": "images/mentors/Yahya_Bokhari.jpg",
     "title": {
       "en": "Associate Research Scientist, Assistant Professor"
     },
@@ -70,7 +70,7 @@
     "order": 4,
     "published": true,
     "name": "Othman Soufan",
-    "image": "images/mentors/Othman_Soufan.png",
+    "image": "images/mentors/Othman_Soufan.jpg",
     "title": {
       "en": "Assistant Professor"
     },
@@ -134,7 +134,7 @@
     "order": 8,
     "published": true,
     "name": "Wei Peng",
-    "image": "images/mentors/Wei_Peng.png",
+    "image": "images/mentors/Wei_Peng.jpg",
     "title": {
       "en": "Research Scientist"
     },
@@ -230,7 +230,7 @@
     "order": 14,
     "published": true,
     "name": "Vaibhav C. Gandhi",
-    "image": "images/mentors/Vaibhav Gandhi.jpg",
+    "image": "images/mentors/Vaibhav_Gandhi.jpg",
     "title": {
       "en": "Assistant Professor"
     },

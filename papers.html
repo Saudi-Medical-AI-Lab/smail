@@ -54,8 +54,8 @@
             <li class="nav-item"><a class="nav-link" href="news.html" data-i18n="nav_news">News</a></li>
             <li class="nav-item"><a class="nav-link" href="FAQ.html" data-i18n="nav_faq">FAQ</a></li>
           </ul>
-          <a href="https://www.sdaia.gov.sa/" target="_blank"><img src="./images/sdaia2.svg" width="100" alt="SDAIA Logo" /></a>
-          <a href="https://www.sdaia.gov.sa/" target="_blank"><img src="./images/ai-year.svg" width="100" alt="AI Year Logo" /></a>
+          <a href="https://www.sdaia.gov.sa/" target="_blank" rel="noopener noreferrer"><img src="./images/sdaia2.svg" width="100" alt="SDAIA Logo" /></a>
+          <a href="https://www.sdaia.gov.sa/" target="_blank" rel="noopener noreferrer"><img src="./images/ai-year.svg" width="100" alt="AI Year Logo" /></a>
         </div>
       </div>
     </nav>
@@ -102,7 +102,7 @@
       AOS.init();
       fetch('footer.html')
         .then(r => r.text())
-        .then(data => { document.getElementById('footer-placeholder').innerHTML = data; })
+        .then(data => { document.getElementById('footer-placeholder').innerHTML = data; if (typeof applyLanguage === 'function') applyLanguage(localStorage.getItem('smail_lang') || 'en'); })
         .catch(e => console.error('Error loading footer:', e));
     </script>
   </body>

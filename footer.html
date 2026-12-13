@@ -3,7 +3,7 @@
   <div class="container">
     <div class="row">
       <div class="col-md-4 m-3">
-        <img src="images/SMAIL Updated.svg" alt="Logo" class="footer-logo mb-3">
+        <img src="images/SMAIL Updated.svg" alt="SMAIL logo" class="footer-logo mb-3">
         <p data-i18n="footer_tagline">A non-profit organization connecting talented students with expert researchers in medical artificial intelligence.</p>
         <p data-i18n="footer_license">Supervised by the Saudi Data and AI Authority (SDAIA) | Licensed by the National Center for Non-Profit Sector under License No. 1100542400</p>
       </div>
@@ -11,13 +11,13 @@
       <div class="col-md-3 m-3">
         <h4 class="mb-4" data-i18n="footer_contact">Contact Us</h4>
         <div class="d-flex gap-3 align-items-center mb-3">
-          <a href="mailto:admin@smail.org.sa" class="social-icon" target="_blank">
+          <a href="mailto:admin@smail.org.sa" class="social-icon" target="_blank" rel="noopener noreferrer">
             <img src="./images/mail.png" alt="email">
           </a>
           <a href="mailto:admin@smail.org.sa" class="footer-link">admin@smail.org.sa</a>
         </div>
         <div class="d-flex gap-3 align-items-center">
-          <a href="https://www.linkedin.com/company/saudi-medical-ai-lab" class="social-icon" target="_blank">
+          <a href="https://www.linkedin.com/company/saudi-medical-ai-lab" class="social-icon" target="_blank" rel="noopener noreferrer">
             <img src="./images/LinkedinWhite.png" alt="LinkedIn">
           </a>
           <a href="https://www.linkedin.com/company/saudi-medical-ai-lab" class="footer-link">Specialized Medical AI Lab</a>
@@ -30,9 +30,3 @@
     </div>
   </div>
 </footer>
-<script>
-  // Re-apply language to footer after it's injected
-  if (typeof applyLanguage === 'function') {
-    applyLanguage(localStorage.getItem('smail_lang') || 'en');
-  }
-</script>

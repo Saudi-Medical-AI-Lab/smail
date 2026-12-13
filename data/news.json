@@ -1,9 +1,31 @@
 [
   {
-    "id": "cohort3-closed",
+    "id": "cohort3-kickoff",
     "published": true,
     "featured": true,
     "order": 0,
+    "date": "2026-12",
+    "tag": "program",
+    "link": "students.html",
+    "external": false,
+    "title": {
+      "en": "Cohort 3 is underway!",
+      "ar": "انطلقت الدفعة الثالثة!"
+    },
+    "summary": {
+      "en": "Our third cohort started on December 1, 2026, with 23 students from universities across Saudi Arabia working with 10 mentors.",
+      "ar": "انطلقت دفعتنا الثالثة في 1 ديسمبر 2026، بمشاركة 23 طالبًا وطالبة من جامعات مختلفة في المملكة يعملون مع 10 مرشدين."
+    },
+    "body": {
+      "en": "Our third cohort officially started on December 1, 2026. Out of 232 applicants, 23 students from universities across Saudi Arabia were matched with 10 mentors from institutions around the world for a 6-month research program. Meet them on our Students and Mentors pages.",
+      "ar": "انطلقت دفعتنا الثالثة رسميًا في 1 ديسمبر 2026. من بين 232 متقدمًا، تم اختيار 23 طالبًا وطالبة من جامعات مختلفة في المملكة وربطهم بـ 10 مرشدين من مؤسسات حول العالم في برنامج بحثي مدته 6 أشهر. تعرّفوا عليهم في صفحتي الطلاب والمرشدين."
+    }
+  },
+  {
+    "id": "cohort3-closed",
+    "published": true,
+    "featured": false,
+    "order": 1,
     "date": "2026-09",
     "tag": "program",
     "link": "/#application",
@@ -25,7 +47,7 @@
     "id": "leap-2026",
     "published": true,
     "featured": false,
-    "order": 1,
+    "order": 2,
     "date": "2026-08",
     "tag": "event",
     "link": "https://onegiantleap.com/",
@@ -48,7 +70,7 @@
     "id": "sponsorship-open",
     "published": true,
     "featured": false,
-    "order": 2,
+    "order": 3,
     "date": "2026-06",
     "tag": "program",
     "link": "/#sponsorship",
@@ -70,7 +92,7 @@
     "id": "biocreative-ix",
     "published": true,
     "featured": false,
-    "order": 3,
+    "order": 4,
     "date": "2025-08",
     "tag": "publication",
     "link": "papers.html",
@@ -92,7 +114,7 @@
     "id": "website-in-arabic",
     "published": true,
     "featured": false,
-    "order": 4,
+    "order": 5,
     "date": "2026-06",
     "tag": "community",
     "link": "/",
@@ -110,18 +132,18 @@
     "id": "growth-2026",
     "published": true,
     "featured": false,
-    "order": 5,
+    "order": 6,
     "date": "2026",
     "tag": "community",
     "link": "students.html",
     "external": false,
     "title": {
-      "en": "20+ mentors, 31+ students, and growing",
-      "ar": "أكثر من 20 مرشدًا و31 طالبًا، والعدد في تزايد"
+      "en": "28+ mentors, 54+ students, and growing",
+      "ar": "أكثر من 28 مرشدًا و54 طالبًا، والعدد في تزايد"
     },
     "summary": {
-      "en": "Across two completed cohorts, SMAIL has paired Saudi university students with mentors from institutions including Stanford, Oxford, and CMU.",
-      "ar": "عبر دفعتين مكتملتين، جمعت سمايل بين طلاب الجامعات السعودية ومرشدين من مؤسسات عالمية منها ستانفورد وأكسفورد و CMU."
+      "en": "Across three cohorts, SMAIL has paired Saudi university students with mentors from institutions including Stanford, Oxford, and CMU.",
+      "ar": "عبر ثلاث دفعات، جمعت سمايل بين طلاب الجامعات السعودية ومرشدين من مؤسسات عالمية منها ستانفورد وأكسفورد و CMU."
     }
   }
 ]

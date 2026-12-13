@@ -98,7 +98,7 @@ const translations = {
     student_feat_2: "Flexible Remote Supervision",
     student_feat_3: "Global Academic Network",
     student_app_label: "Students Application Period",
-    student_date: "From August 16 to September 15, 2026",
+    student_date: "Dates to be announced",
     
     badge_mentors: "For Mentors",
     mentor_heading: "Share Your Expertise and Create Impact",
@@ -107,9 +107,9 @@ const translations = {
     mentor_feat_2: "Expanding Global Collaboration",
     mentor_feat_3: "Inspiring and Guiding Talented Students",
     mentor_app_label: "Mentor Application Period",
-    mentor_date: "From July 19 to September 15, 2026",
+    mentor_date: "Dates to be announced",
     
-    cohort_title: "3rd Cohort",
+    cohort_title: "4th Cohort",
     opening_soon: "Registration is Opening Soon",
     register_now: "Register Now as a Mentor",
     register_now_student: "Register Now as a Student",
@@ -212,7 +212,7 @@ const translations = {
 
     about_badge:      'من نحن',
     about_heading:    'تعزيز الابتكار في <span class="accent-red">الذكاء الاصطناعي الطبي</span>',
-    about_desc:       'مختبر الذكاء الاصطناعي الطبي السعودي (SMAIL) هو برنامج بحثي مفتوح قائم على العمل التطوعي، يهدف إلى تمكين طلاب الجامعات السعودية من المشاركة في أبحاث الذكاء الاصطناعي الطبي تحت إشراف نخبة من الخبراء والمرشدين',
+    about_desc:       'مختبر الذكاء الاصطناعي الطبي المتخصص (SMAIL) هو برنامج بحثي مفتوح قائم على العمل التطوعي، يهدف إلى تمكين طلاب الجامعات السعودية من المشاركة في أبحاث الذكاء الاصطناعي الطبي تحت إشراف نخبة من الخبراء والمرشدين',
 
     stat_mentors:     'مرشد',
     stat_students:    'طالب',
@@ -274,7 +274,7 @@ const translations = {
     student_feat_2: "إشراف مرن عن بُعد",
     student_feat_3: "شبكة أكاديمية عالمية",
     student_app_label: "فترة استقبال طلبات الطلاب",
-    student_date: "من 16 أغسطس إلى 15 سبتمبر 2026",
+    student_date: "سيتم الإعلان عن المواعيد لاحقًا",
     
     badge_mentors: "للمرشدين",
     mentor_heading: "شارك خبرتك واصنع الأثر",
@@ -283,9 +283,9 @@ const translations = {
     mentor_feat_2: "توسيع شبكة التعاون مع خبراء دوليين",
     mentor_feat_3: "إلهام المواهب الطلابية الواعدة وتوجيهها",
     mentor_app_label: "فترة تسجيل المرشدين",
-    mentor_date: "من 19 يوليو إلى 15 سبتمبر 2026",
+    mentor_date: "سيتم الإعلان عن المواعيد لاحقًا",
     
-    cohort_title: "الدفعة الثالثة",
+    cohort_title: "الدفعة الرابعة",
     opening_soon: "التسجيل يُتاح قريبًا",
     register_now: "سجّل الآن كمرشد",
     register_now_student: "سجّل الآن كباحث",
