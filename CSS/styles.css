@@ -729,6 +729,16 @@ html[dir="rtl"] .hero-overlay {
 
 
 
+/* Small institution logo on person cards */
+.person-logo {
+  display: block;
+  height: 34px;
+  width: auto;
+  max-width: 120px;
+  margin: 0.6rem auto 0;
+  object-fit: contain;
+}
+
 /* Alumni Cards */
 .alumni-card {
   background-color: var(--white);

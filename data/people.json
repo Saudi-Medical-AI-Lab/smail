@@ -13,7 +13,8 @@
     "affiliation": {
       "en": "KAIMRC, KSAU-HS"
     },
-    "link": "https://scholar.google.com/citations?user=w8nyAIAAAAAJ&hl=en"
+    "link": "https://scholar.google.com/citations?user=w8nyAIAAAAAJ&hl=en",
+    "logo": "images/uni logos/KSAU 1.png"
   },
   {
     "id": "yahya-bokhari-c1",
@@ -29,7 +30,8 @@
     "affiliation": {
       "en": "KAIMRC, KSAU-HS"
     },
-    "link": "https://scholar.google.com/citations?user=0XIpOtgAAAAJ&hl=en"
+    "link": "https://scholar.google.com/citations?user=0XIpOtgAAAAJ&hl=en",
+    "logo": "images/uni logos/KSAU 1.png"
   },
   {
     "id": "somayah-albaradei-c1",
@@ -45,7 +47,8 @@
     "affiliation": {
       "en": "KAU"
     },
-    "link": "https://scholar.google.com/citations?user=kILVlS0AAAAJ&hl=en"
+    "link": "https://scholar.google.com/citations?user=kILVlS0AAAAJ&hl=en",
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "maytha-alshammari-c1",
@@ -61,7 +64,8 @@
     "affiliation": {
       "en": "Old Dominion University"
     },
-    "link": "https://scholar.google.com/citations?user=vVVqSjMAAAAJ&hl=en&oi=ao"
+    "link": "https://scholar.google.com/citations?user=vVVqSjMAAAAJ&hl=en&oi=ao",
+    "logo": "images/uni logos/ODU.png"
   },
   {
     "id": "othman-soufan-c1",
@@ -77,7 +81,8 @@
     "affiliation": {
       "en": "University of Prince Mugrin"
     },
-    "link": "https://scholar.google.com/citations?user=9m0mYYEAAAAJ&hl=en"
+    "link": "https://scholar.google.com/citations?user=9m0mYYEAAAAJ&hl=en",
+    "logo": "images/uni logos/UPM.png"
   },
   {
     "id": "dr-meshari-alazmi-c1",
@@ -93,7 +98,8 @@
     "affiliation": {
       "en": "University of Hail"
     },
-    "link": "https://www.linkedin.com/in/meshari-alazmi-78a5a945/"
+    "link": "https://www.linkedin.com/in/meshari-alazmi-78a5a945/",
+    "logo": "images/uni logos/UoH.png"
   },
   {
     "id": "mohammed-alliheedi-c1",
@@ -109,7 +115,8 @@
     "affiliation": {
       "en": "Al-Baha University"
     },
-    "link": "https://scholar.google.ca/citations?user=Wcoweq8AAAAJ&hl=en"
+    "link": "https://scholar.google.ca/citations?user=Wcoweq8AAAAJ&hl=en",
+    "logo": "images/uni logos/BU.png"
   },
   {
     "id": "abdulaziz-al-helali-c1",
@@ -125,7 +132,8 @@
     "affiliation": {
       "en": "Prince Sultan University"
     },
-    "link": "https://scholar.google.com/citations?user=leeAfvQAAAAJ&hl=en"
+    "link": "https://scholar.google.com/citations?user=leeAfvQAAAAJ&hl=en",
+    "logo": "images/uni logos/PSU.png"
   },
   {
     "id": "wei-peng-c1",
@@ -141,7 +149,8 @@
     "affiliation": {
       "en": "Stanford University"
     },
-    "link": "https://scholar.google.com/citations?user=TDFM0QYAAAAJ&hl=en"
+    "link": "https://scholar.google.com/citations?user=TDFM0QYAAAAJ&hl=en",
+    "logo": "images/uni logos/Stanford 1.png"
   },
   {
     "id": "abdullah-saeed-abdullah-c2",
@@ -173,7 +182,8 @@
     "affiliation": {
       "en": "Carnegie Mellon University"
     },
-    "link": "mailto:sultanmg.alshehri@gmail.com"
+    "link": "mailto:sultanmg.alshehri@gmail.com",
+    "logo": "images/uni logos/CMU 1.png"
   },
   {
     "id": "dr-ahmad-turki-c2",
@@ -189,7 +199,8 @@
     "affiliation": {
       "en": "King Abdulaziz University"
     },
-    "link": "mailto:aforke@kau.edu.sa"
+    "link": "mailto:aforke@kau.edu.sa",
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "fahd-albinali-c2",
@@ -221,7 +232,8 @@
     "affiliation": {
       "en": "Alfaisal University, Riyadh, Saudi Arabia"
     },
-    "link": "mailto:uop.saima@gmail.com"
+    "link": "mailto:uop.saima@gmail.com",
+    "logo": "images/uni logos/KLD.png"
   },
   {
     "id": "vaibhav-c-gandhi-c2",
@@ -253,7 +265,8 @@
     "affiliation": {
       "en": "Imam Abdulrahman Bin Faisal University"
     },
-    "link": "mailto:sialzahrani@iau.edu.sa"
+    "link": "mailto:sialzahrani@iau.edu.sa",
+    "logo": "images/uni logos/IAU.svg"
   },
   {
     "id": "mohammed-al-sarem-c2",
@@ -269,7 +282,8 @@
     "affiliation": {
       "en": "Taibah University"
     },
-    "link": "mailto:msarem@taibahu.edu.sa"
+    "link": "mailto:msarem@taibahu.edu.sa",
+    "logo": "images/uni logos/Tibah.png"
   },
   {
     "id": "zaki-brahmi-c2",
@@ -285,7 +299,8 @@
     "affiliation": {
       "en": "Sousse University"
     },
-    "link": "mailto:zakibrahmi@gmail.com"
+    "link": "mailto:zakibrahmi@gmail.com",
+    "logo": "images/uni logos/Sousse.png"
   },
   {
     "id": "atheer-alsayah-c2",
@@ -301,7 +316,8 @@
     "affiliation": {
       "en": "Oxford University, KACST"
     },
-    "link": "mailto:atheer.als.ais@gmail.com"
+    "link": "mailto:atheer.als.ais@gmail.com",
+    "logo": "images/uni logos/Kacst 1.png"
   },
   {
     "id": "haifa-f-alhasson-c2",
@@ -316,7 +332,8 @@
     },
     "affiliation": {
       "en": "Qassim University"
-    }
+    },
+    "logo": "images/uni logos/Qassim.svg"
   },
   {
     "id": "sulafah-khaled-noruldeen-c1",
@@ -330,7 +347,8 @@
       "en": "KFUPM"
     },
     "mentor": "Othman Soufan",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "ehab-alqumboz-c1",
@@ -372,7 +390,8 @@
       "en": "Taibah University"
     },
     "mentor": "Meshari Alazmi",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/Tibah.png"
   },
   {
     "id": "ahmed-omar-bajaber-c1",
@@ -386,7 +405,8 @@
       "en": "Prince Sultan University"
     },
     "mentor": "Mohammed Alliheedi",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/PSU.png"
   },
   {
     "id": "omar-osama-rawas-c1",
@@ -400,7 +420,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Abdulrhman Aljouie",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "yahya-alhabboub-c1",
@@ -414,7 +435,8 @@
       "en": "Imam Abdulrahman Bin Faisal University"
     },
     "mentor": "Yahya Bokhari",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/IAU.svg"
   },
   {
     "id": "hanin-eidhah-bin-bishar-c1",
@@ -470,7 +492,8 @@
       "en": "KFUPM"
     },
     "mentor": "AbdulAziz Al-Helali",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "ebtisam-alshehri-c1",
@@ -498,7 +521,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Somayah Albaradei",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "ayatun-ara-c2",
@@ -512,7 +536,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Sultan Alshehri",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "safa-khan-c2",
@@ -526,7 +551,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Haifa F. Alhasson",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "raneem-qasim-althaqafi-c2",
@@ -554,7 +580,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Ahmad Turki",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "manar-eyad-ali-c2",
@@ -582,7 +609,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Atheer Alsayah",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "batool-alhajji-c2",
@@ -624,7 +652,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Zaki Brahmi",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "taif-mashhour-c2",
@@ -722,7 +751,8 @@
       "en": "KFUPM"
     },
     "mentor": "Sultan Alshehri",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "dena-haif-alshuwaih-c2",
@@ -736,7 +766,8 @@
       "en": "King Saud bin Abdulaziz University for Health Sciences"
     },
     "mentor": "Vaibhav Gandhi",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KSAU 1.png"
   },
   {
     "id": "aya-sami-alhabashi-c2",
@@ -750,7 +781,8 @@
       "en": "Alfaisal University"
     },
     "mentor": "Vaibhav Gandhi",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KLD.png"
   },
   {
     "id": "tala-jad",
@@ -870,7 +902,8 @@
     "affiliation": {
       "en": "PhD Student, AI in Medicine, Harvard Medical School",
       "ar": "طالب دكتوراه، الذكاء الاصطناعي في الطب، كلية الطب بجامعة هارفارد"
-    }
+    },
+    "logo": "images/uni logos/HMS.svg"
   },
   {
     "id": "meshari-alazmi",
@@ -888,7 +921,8 @@
     "affiliation": {
       "en": "Associate Professor, University of Hail",
       "ar": "أستاذ مشارك، جامعة حائل"
-    }
+    },
+    "logo": "images/uni logos/UoH.png"
   },
   {
     "id": "abdulrahman-aldeeri",
@@ -922,7 +956,8 @@
     "affiliation": {
       "en": "Harvard Medical School"
     },
-    "link": "https://www.linkedin.com/in/mohammedbaharoon/"
+    "link": "https://www.linkedin.com/in/mohammedbaharoon/",
+    "logo": "images/uni logos/HMS.svg"
   },
   {
     "id": "duaa-salman-alqattan-c3",
@@ -937,7 +972,8 @@
     },
     "affiliation": {
       "en": "Technical and Vocational Training Corporation"
-    }
+    },
+    "logo": "images/uni logos/TVTC.svg"
   },
   {
     "id": "krishna-mridha-c3",
@@ -952,7 +988,8 @@
     },
     "affiliation": {
       "en": "Case Western Reserve University"
-    }
+    },
+    "logo": "images/uni logos/CWRU.svg"
   },
   {
     "id": "saleh-omar-alyemni-c3",
@@ -967,7 +1004,8 @@
     },
     "affiliation": {
       "en": "Bioengineering Institute, KACST"
-    }
+    },
+    "logo": "images/uni logos/Kacst 1.png"
   },
   {
     "id": "md-sabir-hossain-c3",
@@ -982,7 +1020,8 @@
     },
     "affiliation": {
       "en": "King Fahd University of Petroleum & Minerals"
-    }
+    },
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "haifa-f-alhasson-c3",
@@ -997,7 +1036,8 @@
     },
     "affiliation": {
       "en": "Qassim University"
-    }
+    },
+    "logo": "images/uni logos/Qassim.svg"
   },
   {
     "id": "najeh-nafti-c3",
@@ -1012,7 +1052,8 @@
     },
     "affiliation": {
       "en": "INRIA"
-    }
+    },
+    "logo": "images/uni logos/Inria.svg"
   },
   {
     "id": "abdul-aziz-hulleck-c3",
@@ -1042,7 +1083,8 @@
     },
     "affiliation": {
       "en": "Prince Sattam bin Abdulaziz University"
-    }
+    },
+    "logo": "images/uni logos/PSAU.svg"
   },
   {
     "id": "yomna-hassan-c3",
@@ -1057,7 +1099,8 @@
     },
     "affiliation": {
       "en": "German University in Cairo"
-    }
+    },
+    "logo": "images/uni logos/GUC.jpg"
   },
   {
     "id": "ahmed-bajafar-c3",
@@ -1071,7 +1114,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Mohammed Baharoon",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "abdulmalik-alquwayfili-c3",
@@ -1142,7 +1186,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Duaa Salman Alqattan",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "muhammad-ammar-sohail-c3",
@@ -1156,7 +1201,8 @@
       "en": "King Fahd University of Petroleum & Minerals"
     },
     "mentor": "Duaa Salman Alqattan",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "faizan-ahmed-c3",
@@ -1170,7 +1216,8 @@
       "en": "King Fahd University of Petroleum & Minerals"
     },
     "mentor": "Duaa Salman Alqattan",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "hussain-mohsen-c3",
@@ -1184,7 +1231,8 @@
       "en": "Imam Abdulrahman Bin Faisal University"
     },
     "mentor": "Krishna Mridha",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/IAU.svg"
   },
   {
     "id": "abdullah-bukhari-c3",
@@ -1212,7 +1260,8 @@
       "en": "King Abdulaziz University"
     },
     "mentor": "Krishna Mridha",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KAU 1.png"
   },
   {
     "id": "ahmed-bahaj-c3",
@@ -1240,7 +1289,8 @@
       "en": "King Fahd University of Petroleum & Minerals"
     },
     "mentor": "Saleh Omar Alyemni",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "safwan-nabeel-c3",
@@ -1254,7 +1304,8 @@
       "en": "Imam Abdulrahman Bin Faisal University"
     },
     "mentor": "Saleh Omar Alyemni",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/IAU.svg"
   },
   {
     "id": "hasan-akhras-c3",
@@ -1282,7 +1333,8 @@
       "en": "King Fahd University of Petroleum & Minerals"
     },
     "mentor": "Md. Sabir Hossain",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "fatimah-mustapha-c3",
@@ -1324,7 +1376,8 @@
       "en": "King Fahd University of Petroleum & Minerals"
     },
     "mentor": "Najeh Nafti",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFUPM.svg"
   },
   {
     "id": "abdulrahman-solimanie-c3",
@@ -1338,7 +1391,8 @@
       "en": "Prince Sultan University"
     },
     "mentor": "Najeh Nafti",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/PSU.png"
   },
   {
     "id": "shahad-alsultan-c3",
