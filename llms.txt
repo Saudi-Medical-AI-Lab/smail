@@ -1,4 +1,4 @@
-# SMAIL (Saudi Medical AI Lab)
+# SMAIL (Specialized Medical AI Lab)
 
 > SMAIL is an open, volunteer-driven research program that connects students at Saudi universities with experienced mentors worldwide to conduct AI-for-health research. The program is supervised by the Saudi Data and AI Authority (SDAIA) and licensed by the National Center for Non-Profit Sector (License No. 1100542400).
 

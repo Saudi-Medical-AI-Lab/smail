@@ -5,7 +5,7 @@
 <h1 align="center">SMAIL Website</h1>
 
 <p align="center">
-  The website of the Saudi Medical AI Lab: <a href="https://smail.org.sa">smail.org.sa</a>
+  The website of the Specialized Medical AI Lab: <a href="https://smail.org.sa">smail.org.sa</a>
 </p>
 
 <p align="center">

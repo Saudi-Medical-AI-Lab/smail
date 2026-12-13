@@ -36,7 +36,7 @@ const translations = {
 
     about_badge:      'ABOUT US',
     about_heading:    'Empowering Innovation in <span class="accent-red">Medical AI</span>',
-    about_desc:       'The Saudi Medical AI Research Lab (SMAIL) is an open, volunteer-driven research program that supports students in Saudi universities to conduct AI for health research with experienced mentors worldwide.',
+    about_desc:       'The Specialized Medical AI Lab (SMAIL) is an open, volunteer-driven research program that supports students in Saudi universities to conduct AI for health research with experienced mentors worldwide.',
 
     stat_mentors:     'Mentors',
     stat_students:    'Students',
