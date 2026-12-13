@@ -362,7 +362,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Yahya Bokhari",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "ola-alyazidi-c1",
@@ -376,7 +377,8 @@
       "en": "Umm Al-Qura University"
     },
     "mentor": "Somayah Albaradei",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UQU.png"
   },
   {
     "id": "shahad-jeza-alamri-c1",
@@ -450,7 +452,8 @@
       "en": "Tabuk University"
     },
     "mentor": "Meshari Alazmi",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/Tabuk.svg"
   },
   {
     "id": "shahad-mohammad-bakhsh-c1",
@@ -464,7 +467,8 @@
       "en": "King Saud University"
     },
     "mentor": "Maytha Alshammari",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KSU.png"
   },
   {
     "id": "abdulrahman-alhomayany-c1",
@@ -478,7 +482,8 @@
       "en": "Saudi Electronic University"
     },
     "mentor": "Abdulrhman Aljouie",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/SEU.svg"
   },
   {
     "id": "mohammed-almudhry-c1",
@@ -507,7 +512,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Yahya Bokhari",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "anfal-alshehri-c1",
@@ -566,7 +572,8 @@
       "en": "Taif University"
     },
     "mentor": "Saleh Ibrahim Alzahrani",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/Taif.png"
   },
   {
     "id": "hatun-alsafri-c2",
@@ -595,7 +602,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Ahmad Turki",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "gumana-sabri-alkathiri-c2",
@@ -624,7 +632,8 @@
       "en": "King Faisal University"
     },
     "mentor": "Haifa F. Alhasson",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/KFU.webp"
   },
   {
     "id": "layan-mohammed-aljohani-c2",
@@ -638,7 +647,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Saima Jabeen",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "salha-nasser-c2",
@@ -667,7 +677,8 @@
       "en": "Taif University"
     },
     "mentor": "Fahd Albinali",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/Taif.png"
   },
   {
     "id": "abdulkareem-abdulgadir-abdulkareem-omer-c2",
@@ -681,7 +692,8 @@
       "en": "Islamic University of Medina"
     },
     "mentor": "Vaibhav Gandhi",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/IU.svg"
   },
   {
     "id": "raneem-hassan-alyami-c2",
@@ -695,7 +707,8 @@
       "en": "Princess Nora bint Abdul Rahman University"
     },
     "mentor": "Ahmad Turki",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/PNU.png"
   },
   {
     "id": "khadija-anwer-khan-c2",
@@ -709,7 +722,8 @@
       "en": "Dar Al-Hekma College"
     },
     "mentor": "Mohammed Al-Sarem",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/DAH.png"
   },
   {
     "id": "taif-alharbi-c2",
@@ -723,7 +737,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Saleh Ibrahim Alzahrani",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "muna-saleh-dini-c2",
@@ -737,7 +752,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Abdullah Saeed Abdullah",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "almaan-khan-c2",
@@ -1068,7 +1084,8 @@
     },
     "affiliation": {
       "en": "Khalifa University"
-    }
+    },
+    "logo": "images/uni logos/Khalifa.png"
   },
   {
     "id": "mshari-alghadier-c3",
@@ -1130,7 +1147,8 @@
     },
     "mentor": "Mohammed Baharoon",
     "region": null,
-    "link": "https://www.linkedin.com/in/abdulmalik-alquwayfili-0405792a0/"
+    "link": "https://www.linkedin.com/in/abdulmalik-alquwayfili-0405792a0/",
+    "logo": "images/uni logos/IMSIU.webp"
   },
   {
     "id": "salem-laradhi-c3",
@@ -1144,7 +1162,8 @@
       "en": "Islamic University of Madinah"
     },
     "mentor": "Mohammed Baharoon",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/IU.svg"
   },
   {
     "id": "hassan-barmandah-c3",
@@ -1158,7 +1177,8 @@
       "en": "Umm Al-Qura University"
     },
     "mentor": "Mohammed Baharoon",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UQU.png"
   },
   {
     "id": "mohammed-bremoo-c3",
@@ -1172,7 +1192,8 @@
       "en": "Islamic University of Madinah"
     },
     "mentor": "Mohammed Baharoon",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/IU.svg"
   },
   {
     "id": "abdelrahman-soliman-c3",
@@ -1246,7 +1267,8 @@
       "en": "Umm Al-Qura University"
     },
     "mentor": "Krishna Mridha",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UQU.png"
   },
   {
     "id": "duaa-tahir-c3",
@@ -1275,7 +1297,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Saleh Omar Alyemni",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "abdul-ahad-mateen-syed-c3",
@@ -1319,7 +1342,8 @@
       "en": "Umm Al-Qura University"
     },
     "mentor": "Md. Sabir Hossain",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UQU.png"
   },
   {
     "id": "thamer-almaqhawi-c3",
@@ -1348,7 +1372,8 @@
       "en": "Imam Muhammad bin Saud Islamic University"
     },
     "mentor": "Haifa F. Alhasson",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/IMSIU.webp"
   },
   {
     "id": "hasan-shahid-kamal-c3",
@@ -1406,7 +1431,8 @@
       "en": "Princess Nourah bint Abdulrahman University"
     },
     "mentor": "Abdul Aziz Hulleck",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/PNU.png"
   },
   {
     "id": "khalid-alamoudi-c3",
@@ -1420,7 +1446,8 @@
       "en": "University of Jeddah"
     },
     "mentor": "Mshari Alghadier",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UJ.svg"
   },
   {
     "id": "mohammed-omar-c3",
@@ -1434,6 +1461,7 @@
       "en": "Umm Al-Qura University"
     },
     "mentor": "Yomna Hassan",
-    "region": null
+    "region": null,
+    "logo": "images/uni logos/UQU.png"
   }
 ]
