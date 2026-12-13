@@ -946,9 +946,9 @@
     "order": 2,
     "published": true,
     "name": "Krishna Mridha",
-    "image": "images/male-icon.png",
+    "image": "images/mentors/Krishna_Mridha.jpg",
     "title": {
-      "en": "Graduate Research Fellow"
+      "en": "PhD Candidate"
     },
     "affiliation": {
       "en": "Case Western Reserve University"
@@ -961,7 +961,7 @@
     "order": 3,
     "published": true,
     "name": "Saleh Omar Alyemni",
-    "image": "images/male-icon.png",
+    "image": "images/mentors/Saleh_Alyemni.jpg",
     "title": {
       "en": "Researcher"
     },
@@ -1051,7 +1051,7 @@
     "order": 9,
     "published": true,
     "name": "Yomna Hassan",
-    "image": "images/Female-icon.png",
+    "image": "images/mentors/Yomna_Hassan.jpg",
     "title": {
       "en": "Lecturer"
     },
@@ -1080,12 +1080,13 @@
     "order": 1,
     "published": true,
     "name": "Abdulmalik Alquwayfili",
-    "image": "images/male-icon.png",
+    "image": "images/students/Abdulmalik_Alquwayfili.jpg",
     "affiliation": {
       "en": "Imam Muhammad bin Saud Islamic University"
     },
     "mentor": "Mohammed Baharoon",
-    "region": null
+    "region": null,
+    "link": "https://www.linkedin.com/in/abdulmalik-alquwayfili-0405792a0/"
   },
   {
     "id": "salem-laradhi-c3",
@@ -1318,7 +1319,7 @@
     "order": 18,
     "published": true,
     "name": "Fawaz Alharbi",
-    "image": "images/male-icon.png",
+    "image": "images/students/Fawaz_Alharbi.jpg",
     "affiliation": {
       "en": "King Fahd University of Petroleum & Minerals"
     },
