@@ -25,7 +25,7 @@ const translations = {
     nav_faq: 'FAQ',
 
     // ── Footer ──────────────────────────────────────────────
-    footer_tagline: 'A SMAIL (Saudi Medical AI Lab) initiative, under the supervision of the Saudi Data and AI Authority (SDAIA).',
+    footer_tagline: 'A SMAIL (Specialized Medical AI Lab) initiative, under the supervision of the Saudi Data and AI Authority (SDAIA).',
     footer_explore: 'Explore',
     footer_attend: 'Attend',
     footer_more: 'More',
@@ -279,7 +279,7 @@ const translations = {
 
     // ── Organizers ─────────────────────────────────────────────
     org_h1: 'Organizers',
-    org_intro: 'A SMAIL (Saudi Medical AI Lab) initiative, volunteer-run and under the supervision of the Saudi Data and AI Authority (SDAIA).',
+    org_intro: 'A SMAIL (Specialized Medical AI Lab) initiative, volunteer-run and under the supervision of the Saudi Data and AI Authority (SDAIA).',
     org_roles_heading: 'Five volunteer tracks',
     org_roles_body: 'Five ownership areas, each with one accountable owner.',
     role1_label: 'Volunteer Track',
