@@ -4,7 +4,7 @@
 <head>
   <title>SMAIL | Home</title>
   <meta name="description" content="SMAIL is a volunteer-driven research lab empowering Saudi students in Medical AI through global mentorship and innovative healthcare research.">
-  <meta name="keywords" content="SMAIL, Saudi Medical AI, AI Research Lab, Medical AI Saudi Arabia, Healthcare AI Research, Student Research Saudi Arabia, AI Mentorship Program, Saudi Universities AI">
+  <meta name="keywords" content="SMAIL, Specialized Medical AI, AI Research Lab, Medical AI Saudi Arabia, Healthcare AI Research, Student Research Saudi Arabia, AI Mentorship Program, Saudi Universities AI">
   <meta property="og:title" content="SMAIL | Specialized Medical AI Lab">
   <meta property="og:description" content="Join the open research program for Medical AI in Saudi Arabia.">
   <meta property="og:type" content="website">
@@ -82,7 +82,7 @@
           <li class="nav-item"><a class="nav-link" href="news.html" data-i18n="nav_news">News</a></li>
           <li class="nav-item"><a class="nav-link" href="FAQ.html" data-i18n="nav_faq">FAQ</a></li>
         </ul>
-        <a href="https://www.sdaia.gov.sa/" target="_blank"><img src="./images/ai-year.svg" width="100" alt="AI Year Logo" /></a>
+        <a href="https://www.sdaia.gov.sa/" target="_blank" rel="noopener noreferrer"><img src="./images/ai-year.svg" width="100" alt="AI Year Logo" /></a>
       </div>
     </div>
   </nav>
@@ -102,11 +102,11 @@
           <p class="hero-subtitle" data-i18n="hero_subtitle">Connecting Saudi talent with global expertise to transform
             healthcare with AI.</p>
           <div class="sdaia-container d-flex  align-items-center mb-5 mt-5">
-          <a href="https://www.sdaia.gov.sa/" target="_blank"><img src="./images/sdaia2.svg" class="sdaia_logo" alt="SDAIA Logo" /></a>
+          <a href="https://www.sdaia.gov.sa/" target="_blank" rel="noopener noreferrer"><img src="./images/sdaia2.svg" class="sdaia_logo" alt="SDAIA Logo" /></a>
           <p class="sdaia_text" data-i18n="sdaia_text">Under the supervision of the Saudi Data and AI Authority (SDAIA)</p>
           </div>
           <div class="hero-buttons">
-            <a href="https://docs.google.com/forms/d/1ayCyNlArrOUQ-ifweoSGdQp865mX4VnMinzGVMEyuSI/edit" target="_blank"
+            <a href="https://docs.google.com/forms/d/1ayCyNlArrOUQ-ifweoSGdQp865mX4VnMinzGVMEyuSI/edit" target="_blank" rel="noopener noreferrer"
               class="btn btn-secondary-custom" data-i18n="btn_staff">Join as Staff</a>
           </div>
         </div>
@@ -386,11 +386,11 @@
                   <div class="calendar-icon-wrapper mb-3">
                     <i class="bi bi-check-circle"></i>
                   </div>
-                  <h4 class="cohort-title" data-i18n="cohort_title">3rd Cohort</h4>
+                  <h4 class="cohort-title" data-i18n="cohort_title">4th Cohort</h4>
                   <p class="registration-label" data-i18n="student_app_label">Students Application Period</p>
 
                   <div class="date-badge-box my-3">
-                    <span data-app-period data-i18n="student_date">From August 16 to September 15, 2026</span>
+                    <span data-app-period data-i18n="student_date">Dates to be announced</span>
                   </div>
 
                   <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSdm-OE8k8AeeB3IJOtAmpR-MHs945f50QJ9KVlRLaRb0gG52g/viewform" target="_blank" rel="noopener noreferrer"
@@ -446,11 +446,11 @@
                   <div class="calendar-icon-wrapper mb-3">
                     <i class="bi bi-check-circle"></i>
                   </div>
-                  <h4 class="cohort-title" data-i18n="cohort_title">3rd Cohort</h4>
+                  <h4 class="cohort-title" data-i18n="cohort_title">4th Cohort</h4>
                   <p class="registration-label" data-i18n="mentor_app_label">Mentor Application Period</p>
 
                   <div class="date-badge-box my-3">
-                    <span data-app-period data-i18n="mentor_date">From July 19 to September 15, 2026</span>
+                    <span data-app-period data-i18n="mentor_date">Dates to be announced</span>
                   </div>
 
                   <!-- <a href="https://forms.gle/AoHXiFxiQFaCqG8C6" target="_blank" rel="noopener noreferrer"
@@ -539,7 +539,7 @@
 
     fetch('footer.html')
       .then(r => r.text())
-      .then(data => { document.getElementById('footer-placeholder').innerHTML = data; })
+      .then(data => { document.getElementById('footer-placeholder').innerHTML = data; if (typeof applyLanguage === 'function') applyLanguage(localStorage.getItem('smail_lang') || 'en'); })
       .catch(e => console.error('Error loading footer:', e));
 
     // Navbar scroll effect
@@ -552,19 +552,19 @@
     // Saudi community network map
     (function () {
       const studentsData = {
-        SA01: { count: 5, percentage: 16 },
-        SA02: { count: 18, percentage: 58 },
-        SA03: { count: 2, percentage: 7 },
-        SA04: { count: 5, percentage: 16 },
+        SA01: { count: 11, percentage: 20 },
+        SA02: { count: 27, percentage: 50 },
+        SA03: { count: 4, percentage: 7 },
+        SA04: { count: 10, percentage: 19 },
         SA05: { count: 0, percentage: 0 },
         SA06: { count: 0, percentage: 0 },
-        SA07: { count: 1, percentage: 3 },
+        SA07: { count: 1, percentage: 2 },
         SA08: { count: 0, percentage: 0 },
         SA09: { count: 0, percentage: 0 },
         SA10: { count: 0, percentage: 0 },
         SA11: { count: 0, percentage: 0 },
         SA12: { count: 0, percentage: 0 },
-        SA14: { count: 0, percentage: 0 }
+        SA14: { count: 1, percentage: 2 }
       };
 
       // Region IDs follow the ISO 3166-2:SA codes used by the SVG paths.

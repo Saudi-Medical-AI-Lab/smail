@@ -3,50 +3,122 @@
   
   <url>
     <loc>https://smail.org.sa/</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://smail.org.sa/papers.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
   </url>
 
   <url>
     <loc>https://smail.org.sa/FAQ.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
   </url>
 
   <url>
     <loc>https://smail.org.sa/students.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
   </url>
 
   <url>
     <loc>https://smail.org.sa/mentors.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
   </url>
 
   <url>
     <loc>https://smail.org.sa/staff.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
   </url>
 
   <url>
     <loc>https://smail.org.sa/board.html</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
   </url>
 
   <url>
     <loc>https://smail.org.sa/news.html</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
   </url>
 
+
+  <url>
+    <loc>https://smail.org.sa/conference/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/call-for-papers.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/program.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/registration.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/scholarships.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/venue-travel.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/organizers.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/sponsors.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/participants-info.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/ethics.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/news.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://smail.org.sa/conference/faq.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>
