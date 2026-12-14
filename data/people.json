@@ -1286,13 +1286,14 @@
     "order": 9,
     "published": true,
     "name": "Abdullah Bukhari",
-    "image": "images/male-icon.png",
+    "image": "images/students/Abdullah_Bukhari.jpg",
     "affiliation": {
       "en": "Umm Al-Qura University"
     },
     "mentor": "Krishna Mridha",
     "region": null,
-    "logo": "images/uni logos/UQU.png"
+    "logo": "images/uni logos/UQU.png",
+    "link": "https://www.linkedin.com/in/abdullah-bukhari-366074270/"
   },
   {
     "id": "duaa-tahir-c3",
@@ -1445,7 +1446,8 @@
     },
     "mentor": "Najeh Nafti",
     "region": null,
-    "logo": "images/uni logos/PSU.png"
+    "logo": "images/uni logos/PSU.png",
+    "link": "https://www.linkedin.com/in/abdulrahmansolimanie"
   },
   {
     "id": "shahad-alsultan-c3",
