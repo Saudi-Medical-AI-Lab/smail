@@ -1966,3 +1966,10 @@ html[dir="ltr"] .accordion-button::after {
 .footer-logo-link:hover, .footer-logo-link:focus-visible { opacity: 0.85; transform: translateY(-1px); }
 .navbar-brand { transition: opacity 0.2s ease; }
 .navbar-brand:hover { opacity: 0.85; }
+
+/* Keep the navbar logo clickable: the centered menu (absolute, full width) was covering it */
+.custom-navbar .navbar-brand { position: relative; z-index: 3; }
+@media (min-width: 992px) {
+  .custom-navbar .navbar-collapse { pointer-events: none; }
+  .custom-navbar .navbar-collapse > * { pointer-events: auto; }
+}

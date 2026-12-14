@@ -773,3 +773,10 @@ html[dir="rtl"] .accordion-button::after { margin-inline-start: auto; margin-inl
 @media (max-width: 768px) {
   .section-heading { font-size: 1.45rem; }
 }
+
+/* Keep the navbar logo clickable: the centered menu (absolute, full width) was covering it */
+.custom-navbar .navbar-brand { position: relative; z-index: 3; }
+@media (min-width: 992px) {
+  .custom-navbar .navbar-collapse { pointer-events: none; }
+  .custom-navbar .navbar-collapse > * { pointer-events: auto; }
+}
