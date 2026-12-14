@@ -1960,3 +1960,9 @@ html[dir="ltr"] .accordion-button::after {
     align-items: flex-start;
   }
 }
+
+/* Footer logo doubles as the Home link */
+.footer-logo-link { display: inline-block; margin-bottom: 1rem; transition: opacity 0.2s ease, transform 0.2s ease; }
+.footer-logo-link:hover, .footer-logo-link:focus-visible { opacity: 0.85; transform: translateY(-1px); }
+.navbar-brand { transition: opacity 0.2s ease; }
+.navbar-brand:hover { opacity: 0.85; }
