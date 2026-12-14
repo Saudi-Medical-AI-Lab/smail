@@ -937,7 +937,7 @@
       "en": "PhD Student, AI in Medicine, Harvard Medical School",
       "ar": "طالب دكتوراه، الذكاء الاصطناعي في الطب، كلية الطب بجامعة هارفارد"
     },
-    "logo": "images/uni logos/HMS.svg"
+    "logo": "images/uni logos/HMS.svg?v=2"
   },
   {
     "id": "meshari-alazmi",
@@ -995,7 +995,7 @@
       "en": "Harvard Medical School"
     },
     "link": "https://www.linkedin.com/in/mohammedbaharoon/",
-    "logo": "images/uni logos/HMS.svg"
+    "logo": "images/uni logos/HMS.svg?v=2"
   },
   {
     "id": "duaa-salman-alqattan-c3",
