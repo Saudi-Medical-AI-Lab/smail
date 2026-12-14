@@ -1206,13 +1206,14 @@
     "order": 5,
     "published": true,
     "name": "Abdelrahman Soliman",
-    "image": "images/male-icon.png",
+    "image": "images/students/Abdelrahman_Soliman.jpg",
     "affiliation": {
       "en": "King Abdulaziz University"
     },
     "mentor": "Duaa Salman Alqattan",
     "region": null,
-    "logo": "images/uni logos/KAU 1.png"
+    "logo": "images/uni logos/KAU 1.png",
+    "link": "https://www.linkedin.com/in/ar-soliman/"
   },
   {
     "id": "muhammad-ammar-sohail-c3",
@@ -1251,13 +1252,14 @@
     "order": 8,
     "published": true,
     "name": "Hussain Mohsen",
-    "image": "images/male-icon.png",
+    "image": "images/students/Hussain_Mohsen.jpg",
     "affiliation": {
       "en": "Imam Abdulrahman Bin Faisal University"
     },
     "mentor": "Krishna Mridha",
     "region": null,
-    "logo": "images/uni logos/IAU.svg"
+    "logo": "images/uni logos/IAU.svg",
+    "link": "https://www.linkedin.com/in/hussain-mohsen/"
   },
   {
     "id": "abdullah-bukhari-c3",
@@ -1296,13 +1298,14 @@
     "order": 11,
     "published": true,
     "name": "Ahmed Bahaj",
-    "image": "images/male-icon.png",
+    "image": "images/students/Ahmed_Bahaj.jpg",
     "affiliation": {
       "en": "University of Jeddah"
     },
     "mentor": "Saleh Omar Alyemni",
     "region": null,
-    "logo": "images/uni logos/UJ.svg"
+    "logo": "images/uni logos/UJ.svg",
+    "link": "https://www.linkedin.com/in/ahmed-bahaj-6330031b8/"
   },
   {
     "id": "abdul-ahad-mateen-syed-c3",
@@ -1326,13 +1329,14 @@
     "order": 13,
     "published": true,
     "name": "Safwan Nabeel",
-    "image": "images/male-icon.png",
+    "image": "images/students/Safwan_Nabeel.jpg",
     "affiliation": {
       "en": "Imam Abdulrahman Bin Faisal University"
     },
     "mentor": "Saleh Omar Alyemni",
     "region": null,
-    "logo": "images/uni logos/IAU.svg"
+    "logo": "images/uni logos/IAU.svg",
+    "link": "https://www.linkedin.com/in/safwan-nabeel-a499581b9/"
   },
   {
     "id": "hasan-akhras-c3",
@@ -1356,13 +1360,14 @@
     "order": 15,
     "published": true,
     "name": "Thamer Almaqhawi",
-    "image": "images/male-icon.png",
+    "image": "images/students/Thamer_Almaqhawi.jpg",
     "affiliation": {
       "en": "King Fahd University of Petroleum & Minerals"
     },
     "mentor": "Md. Sabir Hossain",
     "region": null,
-    "logo": "images/uni logos/KFUPM.svg"
+    "logo": "images/uni logos/KFUPM.svg",
+    "link": "https://www.linkedin.com/in/thamer-almaqhawi"
   },
   {
     "id": "fatimah-mustapha-c3",
