@@ -100,7 +100,7 @@
   function renderCohorts(host, people, cohorts, group) {
     const list = cohorts.filter(c => c.published !== false);
     if (!list.length) return;
-    if (!list.some(c => c.id === activeCohort)) activeCohort = list[0].id;
+    if (!list.some(c => c.id === activeCohort)) activeCohort = Math.max(...list.map(c => c.id)); // default: newest cohort
     host.textContent = '';
     const tabs = make('ul', 'nav nav-tabs cohort-tabs justify-content-center mb-4');
     tabs.setAttribute('role', 'tablist');
