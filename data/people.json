@@ -802,9 +802,9 @@
   },
   {
     "id": "tala-jad",
-    "group": "staff",
+    "group": "staff_alumni",
     "cohort": null,
-    "order": 0,
+    "order": 3,
     "published": true,
     "name": "Tala Jad",
     "image": "images/Female-icon.png"
@@ -813,7 +813,7 @@
     "id": "mohsin-iqbal",
     "group": "staff",
     "cohort": null,
-    "order": 1,
+    "order": 0,
     "published": true,
     "name": "Mohsin Iqbal",
     "image": "images/male-icon.png",
@@ -823,7 +823,7 @@
     "id": "fatima-lajam",
     "group": "staff",
     "cohort": null,
-    "order": 2,
+    "order": 1,
     "published": true,
     "name": "Fatima Lajam",
     "image": "images/Female-icon.png"
@@ -832,7 +832,7 @@
     "id": "hassan-barmandah",
     "group": "staff",
     "cohort": null,
-    "order": 3,
+    "order": 2,
     "published": true,
     "name": "Hassan Barmandah",
     "image": "images/staff/Hassan-Barmandah.jpg",
@@ -842,7 +842,7 @@
     "id": "loubna-alaidaros",
     "group": "staff",
     "cohort": null,
-    "order": 4,
+    "order": 3,
     "published": true,
     "name": "Loubna Alaidaros",
     "image": "images/Female-icon.png"
@@ -851,9 +851,27 @@
     "id": "shahad-alsultan",
     "group": "staff",
     "cohort": null,
-    "order": 5,
+    "order": 4,
     "published": true,
     "name": "Shahad Alsultan",
+    "image": "images/Female-icon.png"
+  },
+  {
+    "id": "hala-alfawaz",
+    "group": "staff",
+    "cohort": null,
+    "order": 5,
+    "published": true,
+    "name": "Hala Alfawaz",
+    "image": "images/Female-icon.png"
+  },
+  {
+    "id": "sarah-bin-hamdan",
+    "group": "staff",
+    "cohort": null,
+    "order": 6,
+    "published": true,
+    "name": "Sarah Bin Hamdan",
     "image": "images/Female-icon.png"
   },
   {
