@@ -43,6 +43,7 @@
     ]
   }
   </script>
+  <script src="./JS/loading-bar.js?v=20261213a"></script>
 </head>
 
 <body>
@@ -711,24 +712,35 @@
       } else { reveal(); }
     })();
 
-    // University carousel
+    // University carousel: infinite loop (logos duplicated once; position wraps by one set width)
     const carousel = document.querySelector('.universities-carousel');
+    const track = carousel.querySelector('.universities-track');
+    const originals = [...track.children];
+    originals.forEach(el => { const c = el.cloneNode(true); c.setAttribute('aria-hidden', 'true'); track.appendChild(c); });
     let isDown = false, startX, scrollLeft, isHovering = false;
-    function autoScroll() {
-  if (!isDown && !isHovering) {
-
-    const isRTL = document.documentElement.dir === 'rtl';
-
-    if (isRTL) {
-      carousel.scrollLeft -= 1;
-    } else {
-      carousel.scrollLeft += 1;
+    const setWidth = () => Math.abs(track.children[originals.length].offsetLeft - track.children[0].offsetLeft);
+    let pos = 0; // float position (distance scrolled, always positive)
+    function wrap() {
+      const w = setWidth(); if (!w) return;
+      const isRTL = document.documentElement.dir === 'rtl';
+      let cur = Math.abs(carousel.scrollLeft);
+      if (cur >= w) cur -= w;
+      else if (cur <= 0 && (isDown || isHovering)) cur += w;
+      if (cur !== Math.abs(carousel.scrollLeft)) { carousel.scrollLeft = isRTL ? -cur : cur; }
+      return cur;
     }
-
-  }
-
-  requestAnimationFrame(autoScroll);
-}
+    function autoScroll() {
+      const isRTL = document.documentElement.dir === 'rtl';
+      if (!isDown && !isHovering) {
+        const w = setWidth();
+        pos += 1;
+        if (w && pos >= w) pos -= w;
+        carousel.scrollLeft = isRTL ? -pos : pos;
+      } else {
+        const cur = wrap(); if (cur !== undefined) pos = cur;
+      }
+      requestAnimationFrame(autoScroll);
+    }
     requestAnimationFrame(autoScroll);
     carousel.addEventListener('mousedown', (e) => { isDown = true; carousel.style.cursor = 'grabbing'; startX = e.pageX - carousel.offsetLeft; scrollLeft = carousel.scrollLeft; });
     carousel.addEventListener('mouseup', () => { isDown = false; carousel.style.cursor = 'grab'; });
