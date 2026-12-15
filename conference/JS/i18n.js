@@ -40,7 +40,7 @@ const translations = {
     lang_toggle_label: 'AR',
 
     // ── Home: Hero ──────────────────────────────────────────
-    hero_eyebrow: 'SMAIL First Conference, Proposed Sep 28, 2027, Riyadh',
+    hero_eyebrow: 'SMAIL First Conference, Proposed Sep 21, 2027, Riyadh',
     hero_title_pre: 'MEDICAL AI RESEARCH',
     hero_title_accent: 'IN SAUDI ARABIA',
     hero_subtitle: 'A one-day, peer-reviewed medical AI research conference, under the supervision of SDAIA.',
@@ -84,7 +84,7 @@ const translations = {
     dates_window_4: 'TBA',
     dates_window_5: 'TBA',
     dates_window_6: 'TBA',
-    dates_window_7: 'Sep 28, 2027',
+    dates_window_7: 'Sep 21, 2027',
     dates_status_planned: 'Planned',
     dates_status_tba: 'TBA',
     dates_status_proposed: 'Proposed',
@@ -360,7 +360,7 @@ const translations = {
     faqc_q5: "What's the review process?",
     faqc_a5: 'Submission via OpenReview, double-blind review, with at least three reviewers per full paper.',
     faqc_q6: 'Where and when is the conference?',
-    faqc_a6: 'Proposed for September 28, 2027, in Riyadh, pending final committee approval. The venue has not been finalized yet; see the Venue & Travel page.',
+    faqc_a6: 'Proposed for September 21, 2027, in Riyadh, pending final committee approval. The venue has not been finalized yet; see the Venue & Travel page.',
     faqc_q7: 'How can my organization sponsor the conference?',
     faqc_a7: 'See the Sponsors page for the proposed tiers, or contact the organizing team directly by email.',
     faqc_q8: 'I have another question. Who do I contact?',
@@ -400,7 +400,7 @@ const translations = {
     lang_toggle_label: 'EN',
 
     // ── Home: Hero ──────────────────────────────────────────
-    hero_eyebrow: 'مؤتمر سمايل الأول، مقترح ٢٨ سبتمبر ٢٠٢٧، الرياض',
+    hero_eyebrow: 'مؤتمر سمايل الأول، مقترح ٢١ سبتمبر ٢٠٢٧، الرياض',
     hero_title_pre: 'أبحاث الذكاء الاصطناعي الطبي',
     hero_title_accent: 'في السعودية',
     hero_subtitle: 'مؤتمر علمي مدته يوم واحد لأبحاث الذكاء الاصطناعي الطبي، محكّم علميًا، وينعقد برعاية SDAIA.',
@@ -444,7 +444,7 @@ const translations = {
     dates_window_4: 'لم يُحدد بعد',
     dates_window_5: 'لم يُحدد بعد',
     dates_window_6: 'لم يُحدد بعد',
-    dates_window_7: '٢٨ سبتمبر ٢٠٢٧',
+    dates_window_7: '٢١ سبتمبر ٢٠٢٧',
     dates_status_planned: 'مخطط',
     dates_status_tba: 'لم يُحدد',
     dates_status_proposed: 'مقترح',
@@ -720,7 +720,7 @@ const translations = {
     faqc_q5: 'ما هي عملية المراجعة؟',
     faqc_a5: 'التقديم عبر OpenReview، بتحكيم مزدوج التعمية، من ثلاثة محكّمين على الأقل لكل بحث كامل.',
     faqc_q6: 'أين ومتى يُعقد المؤتمر؟',
-    faqc_a6: 'مقترح في ٢٨ سبتمبر ٢٠٢٧ في الرياض، بانتظار الاعتماد النهائي من اللجنة. لم يُحدد المكان بعد؛ انظر صفحة المكان والسفر.',
+    faqc_a6: 'مقترح في ٢١ سبتمبر ٢٠٢٧ في الرياض، بانتظار الاعتماد النهائي من اللجنة. لم يُحدد المكان بعد؛ انظر صفحة المكان والسفر.',
     faqc_q7: 'كيف يمكن لمؤسستنا رعاية المؤتمر؟',
     faqc_a7: 'طالع صفحة الرعاة للاطلاع على الفئات المقترحة، أو تواصل مباشرة مع فريق التنظيم عبر البريد الإلكتروني.',
     faqc_q8: 'لدي سؤال آخر، بمن أتواصل؟',
