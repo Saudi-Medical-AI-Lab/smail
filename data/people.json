@@ -1148,13 +1148,14 @@
     "order": 0,
     "published": true,
     "name": "Ahmed Bajafar",
-    "image": "images/male-icon.png",
+    "image": "images/students/Ahmed_Bajafar.jpg",
     "affiliation": {
       "en": "King Abdulaziz University"
     },
     "mentor": "Mohammed Baharoon",
     "region": null,
-    "logo": "images/uni logos/KAU 1.png"
+    "logo": "images/uni logos/KAU 1.png",
+    "link": "https://www.linkedin.com/in/ahmedbajafar/"
   },
   {
     "id": "abdulmalik-alquwayfili-c3",
