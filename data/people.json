@@ -1210,7 +1210,7 @@
     "order": 4,
     "published": true,
     "name": "Mohammed Bremoo",
-    "image": "images/male-icon.png",
+    "image": "images/students/Mohammed_Bremoo.jpg",
     "affiliation": {
       "en": "Islamic University of Madinah"
     },
@@ -1411,13 +1411,14 @@
     "order": 17,
     "published": true,
     "name": "Hasan Shahid Kamal",
-    "image": "images/male-icon.png",
+    "image": "images/students/Hasan_Kamal.jpg",
     "affiliation": {
       "en": "King Khalid University"
     },
     "mentor": "Haifa F. Alhasson",
     "region": null,
-    "logo": "images/uni logos/KKU.svg"
+    "logo": "images/uni logos/KKU.svg",
+    "link": "https://www.linkedin.com/in/hasan-kamal-157864245/"
   },
   {
     "id": "fawaz-alharbi-c3",
