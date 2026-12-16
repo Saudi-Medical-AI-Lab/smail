@@ -18,7 +18,7 @@
 
 SMAIL is an open, volunteer-driven research program. It connects students at Saudi universities with experienced mentors worldwide to do AI-for-health research, with the goal of producing first-author papers. The program is supervised by the Saudi Data and AI Authority (SDAIA).
 
-This repo is the public website: the home page, mentors, students, staff, board, news, publications, FAQ, and the conference pages.
+This repo is the public website: the home page, mentors, students, staff, board, news, publications, and FAQ.
 
 ## How the site is built
 
@@ -30,7 +30,6 @@ CSS/        styles
 JS/         content.js (draws people, news and banner), i18n.js (translations), navbarScript.js
 data/       the content, as simple JSON files
 images/     logos and member photos
-conference/ the conference microsite
 ```
 
 ### Content lives in `data/`
