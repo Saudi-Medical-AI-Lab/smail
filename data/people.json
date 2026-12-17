@@ -1167,12 +1167,11 @@
     "name": "Abdulmalik Alquwayfili",
     "image": "images/students/Abdulmalik_Alquwayfili.jpg",
     "affiliation": {
-      "en": "Imam Muhammad bin Saud Islamic University"
+      "en": "King Abdullah University of Science and Technology"
     },
     "mentor": "Mohammed Baharoon",
     "region": null,
-    "link": "https://www.linkedin.com/in/abdulmalik-alquwayfili-0405792a0/",
-    "logo": "images/uni logos/IMSIU.webp"
+    "link": "https://www.linkedin.com/in/abdulmalik-alquwayfili-0405792a0/"
   },
   {
     "id": "salem-laradhi-c3",
@@ -1304,7 +1303,7 @@
     "order": 10,
     "published": true,
     "name": "Duaa Tahir",
-    "image": "images/Female-icon.png",
+    "image": "images/students/Duaa_Tahir.jpg",
     "affiliation": {
       "en": "King Abdulaziz University"
     },
@@ -1397,13 +1396,14 @@
     "order": 16,
     "published": true,
     "name": "Fatimah Mustapha",
-    "image": "images/Female-icon.png",
+    "image": "images/students/Fatimah_Mustapha.jpg",
     "affiliation": {
       "en": "Imam Muhammad bin Saud Islamic University"
     },
     "mentor": "Haifa F. Alhasson",
     "region": null,
-    "logo": "images/uni logos/IMSIU.webp"
+    "logo": "images/uni logos/IMSIU.webp",
+    "link": "https://www.linkedin.com/in/fatimah-mustapha-95476a183"
   },
   {
     "id": "hasan-shahid-kamal-c3",
