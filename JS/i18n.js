@@ -24,9 +24,9 @@ const translations = {
     footer_tagline:   'A non-profit organization connecting talented students with expert researchers in medical artificial intelligence.',
     footer_contact:   'Contact Us',
     footer_copyright: '© 2026 Specialized Medical AI Lab. All Rights Reserved.',
-    footer_mission:   '<strong>Our mission:</strong> to advance medical artificial intelligence research in Saudi Arabia by pairing university students with expert mentors to carry out and publish original research.',
-    footer_address:   'Address: Northern Ring Road, Al Nakheel District, Riyadh 12382, Saudi Arabia',
-    footer_license:   'Supervised by the Saudi Data and AI Authority (SDAIA) | Licensed by the National Center for Non-Profit Sector under License No. 1100542400 | Unified National No. 7053934381',
+    footer_mission:   '<strong>Our mission:</strong> advancing medical AI research in Saudi Arabia by pairing students with expert mentors.',
+    footer_address:   'Northern Ring Road, Al Nakheel, Riyadh 12382, Saudi Arabia',
+    footer_license:   'Supervised by SDAIA | License No. 1100542400 | Unified No. 7053934381',
 
     // ── index.html ──────────────────────────────────────────
     hero_title:       'BRIDGING MINDS IN<br><span class="accent-red">SAUDI HEALTHCARE</span>',
@@ -200,9 +200,9 @@ const translations = {
 
     // ── Footer ──────────────────────────────────────────────
     footer_tagline:   'جمعية أهلية غير ربحية تعمل على ربط الطلاب المتميزين بالباحثين والخبراء في مجال الذكاء الاصطناعي الطبي,',
-    footer_mission:   '<strong>رسالتنا:</strong> تعزيز أبحاث الذكاء الاصطناعي الطبي في المملكة العربية السعودية من خلال ربط طلاب الجامعات بمرشدين خبراء لإجراء أبحاث أصيلة ونشرها.',
-    footer_address:   'العنوان: طريق الدائري الشمالي، حي النخيل، الرياض 12382، المملكة العربية السعودية',
-    footer_license:   'تحت إشراف الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) | مرخصة من المركز الوطني لتنمية القطاع غير الربحي برقم: 1100542400 | الرقم الوطني الموحد: 7053934381',
+    footer_mission:   '<strong>رسالتنا:</strong> تعزيز أبحاث الذكاء الاصطناعي الطبي في المملكة بربط الطلاب بمرشدين خبراء.',
+    footer_address:   'طريق الدائري الشمالي، حي النخيل، الرياض 12382، المملكة العربية السعودية',
+    footer_license:   'تحت إشراف سدايا | ترخيص رقم 1100542400 | الرقم الموحد 7053934381',
     footer_contact:   'تواصل معنا',
     footer_copyright: '© 2026 Specialized Medical AI Lab. All Rights Reserved.',
 
