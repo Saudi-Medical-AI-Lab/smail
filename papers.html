@@ -94,12 +94,12 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="./JS/i18n.js"></script>
+    <script src="./JS/i18n.js?v=20261231"></script>
     <script src="./JS/navbarScript.js"></script>
 
     <script>
       AOS.init();
-      fetch('footer.html')
+      fetch('footer.html', { cache: 'no-cache' })
         .then(r => r.text())
         .then(data => { document.getElementById('footer-placeholder').innerHTML = data; if (typeof applyLanguage === 'function') applyLanguage(localStorage.getItem('smail_lang') || 'en'); })
         .catch(e => console.error('Error loading footer:', e));
