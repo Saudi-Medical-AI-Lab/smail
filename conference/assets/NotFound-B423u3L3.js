@@ -1,0 +1,1 @@
+import{l as e,n as t,t as n}from"./Section-Bdyh3lD5.js";import{n as r}from"./Button-Byp9ULer.js";import{o as i}from"./is-svg-element-MPAICyWH.js";var a=i();function o(){let{notFound:i}=e().common;return a.jsxs(a.Fragment,{children:[a.jsx(t,{title:i.title,lead:i.text}),a.jsx(`div`,{className:n,children:a.jsx(r,{page:`home`,children:i.back})})]})}export{o as NotFound};
