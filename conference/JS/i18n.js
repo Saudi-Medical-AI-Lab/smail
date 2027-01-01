@@ -40,7 +40,7 @@ const translations = {
     lang_toggle_label: 'AR',
 
     // ── Home: Hero ──────────────────────────────────────────
-    hero_eyebrow: 'SMAIL First Conference, Proposed Sep 21, 2027, Riyadh',
+    hero_eyebrow: 'SMAIL Conference 2027, Proposed Sep 21, Riyadh',
     hero_title_pre: 'MEDICAL AI RESEARCH',
     hero_title_accent: 'IN SAUDI ARABIA',
     hero_subtitle: 'A one-day, peer-reviewed medical AI research conference, under the supervision of SDAIA.',
@@ -170,7 +170,7 @@ const translations = {
     btn_contact_us: 'Contact the organizers',
 
     // ── Shared: interior page kicker ─────────────────────────
-    page_kicker: 'SMAIL Conference, First Edition 2027',
+    page_kicker: 'SMAIL Conference 2027',
 
     // ── Call for Papers ───────────────────────────────────────
     cfp_h1: 'Call for Papers',
@@ -404,7 +404,7 @@ const translations = {
     lang_toggle_label: 'EN',
 
     // ── Home: Hero ──────────────────────────────────────────
-    hero_eyebrow: 'مؤتمر سمايل الأول، مقترح ٢١ سبتمبر ٢٠٢٧، الرياض',
+    hero_eyebrow: 'مؤتمر سميل ٢٠٢٧، مقترح ٢١ سبتمبر، الرياض',
     hero_title_pre: 'أبحاث الذكاء الاصطناعي الطبي',
     hero_title_accent: 'في السعودية',
     hero_subtitle: 'مؤتمر علمي مدته يوم واحد لأبحاث الذكاء الاصطناعي الطبي، محكّم علميًا، وينعقد برعاية SDAIA.',
@@ -534,7 +534,7 @@ const translations = {
     btn_contact_us: 'تواصل مع المنظمين',
 
     // ── Shared: interior page kicker ─────────────────────────
-    page_kicker: 'مؤتمر سمايل، الدورة الأولى ٢٠٢٧',
+    page_kicker: 'مؤتمر سميل ٢٠٢٧',
 
     // ── Call for Papers ───────────────────────────────────────
     cfp_h1: 'الدعوة لتقديم الأبحاث',
